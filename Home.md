@@ -13,3 +13,5 @@ Similar Microsoft drivers examples:
 
 ## Structures:
 [_WDF_USB_CONTROL_SETUP_PACKET](https://github.com/Manel3/usbpower/wiki/_WDF_USB_CONTROL_SETUP_PACKET)
+
+.
